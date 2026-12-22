@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.python-version
+.venv/
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# AgentReplay local storage
+.agentreplay/
+
+# Next.js
+apps/dashboard/.next/
+apps/dashboard/out/
+apps/dashboard/node_modules/
+apps/dashboard/.env.local
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+*.egg-info/
+.turbo/
+
+# Local test and build artifacts
+.coverage*
+coverage_html/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.tsbuildinfo
+.env.*
+!.env.example

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentreplay-replay-engine"
+version = "0.1.0"
+description = "AgentReplay replay, comparison and evaluation engine"
+requires-python = ">=3.9"
+dependencies = [
+    "agentreplay>=0.1.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["replay_engine*"]

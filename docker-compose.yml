@@ -1,0 +1,24 @@
+# AgentReplay local-first deployment.
+#
+# The SDK and server store data on disk (SQLite) by default -- no network or
+# external services are required. PostgreSQL can be swapped in later as the
+# storage backend without changing the SDK.
+#
+# Run: docker compose up
+# Then open the dashboard (served separately) pointed at http://localhost:8000
+#   cd apps/dashboard && npm run dev
+
+services:
+  server:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    environment:
+      AGENTREPLAY_STORAGE_DIR: /data
+    ports:
+      - "8000:8000"
+    volumes:
+      - agentreplay_storage:/data
+
+volumes:
+  agentreplay_storage:
